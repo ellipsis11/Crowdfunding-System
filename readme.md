@@ -44,3 +44,6 @@ Features:
 
 - Email generation and sending
 - Email delivery status tracking
+
+## Main Page
+<img width="1279" height="698" alt="Image" src="https://github.com/user-attachments/assets/b8051f81-fa93-416b-9a44-b7ce9a5b3886" />
